@@ -1,177 +1,151 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-PE" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LifeGlam Salón | Salón de Belleza Premium en Perú</title>
-  <meta name="description" content="LifeGlam Salón: coloración, tratamientos capilares y styling premium. Reserva tu cita por WhatsApp y vive una experiencia de belleza elegante y personalizada.">
-  <meta name="keywords" content="salón de belleza, spa, coloración, balayage, keratina, corte, peinado, LifeGlam Salón">
-  <meta name="author" content="LifeGlam Salón">
-  <meta property="og:title" content="LifeGlam Salón | Belleza Premium">
-  <meta property="og:description" content="Transforma tu imagen con servicios de belleza premium. Reserva por WhatsApp.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/img/hero2.jpg">
-  <meta property="og:locale" content="es_PE">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LifeGlam · Sistema para salones de belleza</title>
+  <meta name="description" content="Sistema para salones de belleza en Perú: agenda por estilista, mejor horario, cobro, comisiones, recordatorios por WhatsApp y reservas en tu web. Demo de LifeSystem Solutions.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e30613'/%3E%3Cpath d='M10 22c4-1 6.5-4 6.5-8.5V8.5M22 22c-4-1-6.5-4-6.5-8.5' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16' cy='7' r='2' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=3">
+  <link rel="stylesheet" href="css/app.css?v=3">
+  <link rel="stylesheet" href="css/landing.css?v=3">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('lifeglam-tema')||'light'}catch(e){}</script>
 </head>
-<body>
-  <header class="site-header" id="inicio">
-    <div class="container nav-wrap">
-      <a class="brand" href="#inicio" aria-label="Inicio LifeGlam Salón">
-        <span class="brand-logo">LG</span>
-        <span class="brand-text">LifeGlam Salón</span>
-      </a>
-      <nav class="main-nav" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#galeria">Galería</a>
-        <a href="#testimonios">Testimonios</a>
-        <a href="#contacto">Contacto</a>
+<body class="landing">
+  <header class="l-top">
+    <div class="l-wrap l-top-in">
+      <a class="marca" href="index.html" id="l-logo" aria-label="LifeGlam, inicio"></a>
+      <nav class="l-nav" aria-label="Secciones">
+        <a href="#como">Cómo funciona</a>
+        <a href="#planes">Planes</a>
+        <a href="#calculadora">Ahorro</a>
+        <a href="web.html">Web de ejemplo</a>
       </nav>
-      <button class="btn btn-whatsapp whatsapp" type="button">Reservar ahora</button>
+      <button type="button" class="btn btn-ghost btn-icon btn-sm" id="btn-tema" aria-label="Cambiar tema"></button>
+      <a class="btn btn-dark btn-sm" href="#probar">Probar el demo</a>
     </div>
   </header>
 
   <main>
-    <section class="hero section" aria-label="Presentación del salón">
-      <div class="hero-overlay"></div>
-      <div class="container hero-content reveal">
-        <p class="eyebrow">Salón de Belleza Premium</p>
-        <h1>Realza tu belleza con una experiencia de lujo hecha a tu medida</h1>
-        <p class="hero-copy">Especialistas en coloración, styling y tratamientos capilares para mujeres que buscan verse impecables y sentirse seguras en cada ocasión.</p>
-        <div class="hero-actions">
-          <button class="btn btn-whatsapp whatsapp" type="button">Agendar por WhatsApp</button>
-          <a class="btn btn-secondary" href="#servicios">Ver servicios</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="about section" aria-label="Sobre LifeGlam Salón">
-      <div class="container about-grid">
-        <figure class="about-image reveal">
-          <img src="assets/img/about.jpg" alt="Interior elegante de LifeGlam Salón">
-        </figure>
-        <div class="about-copy reveal">
-          <p class="eyebrow">Nuestra esencia</p>
-          <h2>El arte de la belleza con atención personalizada</h2>
-          <p>En LifeGlam Salón combinamos técnica, tendencias y asesoría profesional para crear looks que respeten tu estilo y potencien tu imagen.</p>
-          <div class="stats" aria-label="Indicadores de experiencia">
-            <article class="stat-card">
-              <strong>10+</strong>
-              <span>Años de experiencia</span>
-            </article>
-            <article class="stat-card">
-              <strong>5K+</strong>
-              <span>Clientas satisfechas</span>
-            </article>
-            <article class="stat-card">
-              <strong>98%</strong>
-              <span>Recomendación directa</span>
-            </article>
+    <section class="l-hero">
+      <div class="l-wrap l-hero-in">
+        <div class="l-hero-t">
+          <h1>Una silla vacía es plata que no vuelve.</h1>
+          <p class="l-lead">LifeGlam es el sistema para salones de belleza en Perú. Arma la agenda de cada estilista, propone el mejor horario para cada cita, recuerda a tus clientas por WhatsApp y te avisa a quién le toca su retoque antes de que se vaya a otro salón.</p>
+          <div class="fila">
+            <a class="btn btn-primary btn-lg" href="app.html?plan=completo&demo=recepcion#/agenda?nueva=1&ejemplo=1">Probar el sistema</a>
+            <a class="btn btn-line btn-lg" href="web.html">Ver la web para sus clientas</a>
           </div>
+          <p class="l-nota">Demo con datos ficticios de un salón inventado. No necesita registrarse.</p>
         </div>
+        <div class="l-widget caja" id="widget" aria-label="Simulador del mejor horario"></div>
       </div>
     </section>
 
-    <section class="services section" id="servicios" aria-labelledby="services-title">
-      <div class="container">
-        <p class="eyebrow reveal">Servicios exclusivos</p>
-        <h2 id="services-title" class="reveal">Todo lo que necesitas para brillar con estilo</h2>
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <img src="assets/img/service-estilo.jpg" alt="Servicio profesional de coloración">
-            <div class="service-body">
-              <h3>Coloración Premium</h3>
-              <p>Balayage, babylights, corrección de color y tonos personalizados para un acabado sofisticado.</p>
-            </div>
-          </article>
-          <article class="service-card reveal">
-            <img src="assets/img/service-tratamiento.jpg" alt="Aplicación de tratamiento capilar">
-            <div class="service-body">
-              <h3>Tratamientos Capilares</h3>
-              <p>Hidratación profunda, keratina y terapias regenerativas para recuperar brillo y suavidad.</p>
-            </div>
-          </article>
-          <article class="service-card reveal">
-            <img src="assets/img/service-peinado.jpg" alt="Peinado y styling para ocasión especial">
-            <div class="service-body">
-              <h3>Corte & Styling</h3>
-              <p>Diseños modernos y peinados de alto impacto adaptados a tu rostro, estilo y ocasión.</p>
-            </div>
-          </article>
-        </div>
+    <section class="l-sec l-dolor">
+      <div class="l-wrap l-dos">
+        <h2>En un salón, la plata se pierde en los huecos.</h2>
+        <ul class="l-dolores">
+          <li><b>La agenda está en un cuaderno</b> o en el WhatsApp de cada estilista, y nadie ve los huecos hasta que ya pasaron.</li>
+          <li><b>Una clienta que no viene</b> deja 90 minutos perdidos que nadie avisó a tiempo para llenar.</li>
+          <li><b>La clienta de tinte se fue a otro salón</b> porque nadie le escribió cuando le tocaba su retoque.</li>
+          <li><b>Las comisiones se calculan a mano</b> a fin de mes y siempre hay una discusión.</li>
+        </ul>
       </div>
     </section>
 
-    <section class="gallery section" id="galeria" aria-labelledby="gallery-title">
-      <div class="container">
-        <p class="eyebrow reveal">Resultados reales</p>
-        <h2 id="gallery-title" class="reveal">Galería de transformaciones</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-item large reveal">
-            <img src="assets/img/antes-despues.jpg" alt="Antes y después de coloración profesional">
+    <section class="l-sec" id="como">
+      <div class="l-wrap">
+        <h2 class="l-h2">Cómo funciona un día con LifeGlam</h2>
+        <p class="l-sub">Capturas reales del sistema de demostración.</p>
+        <div class="l-pasos">
+          <figure class="l-paso">
+            <img src="img/capturas/agenda.png" alt="Agenda del día con una columna por estilista y las citas por tipo de servicio" loading="lazy" width="1440" height="900">
+            <figcaption><b>Toda la agenda en una pantalla.</b> Una columna por estilista, con su horario y lo ocupado. Recepción toca un espacio libre y agenda; cada cita muestra si está confirmada, en atención o lista para cobrar.</figcaption>
           </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/img/hero.jpg" alt="Estilista realizando acabado final">
+          <figure class="l-paso">
+            <img src="img/capturas/mejor-horario.png" alt="Nueva cita con los mejores horarios sugeridos y su puntaje" loading="lazy" width="1440" height="1200">
+            <figcaption><b>El mejor horario, no el primero que aparece.</b> Para cada cita el sistema propone horarios con un puntaje de 0 a 100: cercanía a la hora que pide la clienta, su estilista de siempre, que no deje tiempos muertos y que la carga quede pareja.</figcaption>
           </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/img/productos.jpg" alt="Productos de cuidado capilar premium">
+          <figure class="l-paso">
+            <img src="img/capturas/recordatorios.png" alt="Clientas a las que les toca volver con el mensaje de WhatsApp listo" loading="lazy" width="1440" height="900">
+            <figcaption><b>Que vuelvan antes de irse a otro lado.</b> Cada servicio tiene su tiempo de retoque. El sistema muestra a quién le toca, con el mensaje listo y un horario libre sugerido.</figcaption>
           </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/img/service-coloracion.jpg" alt="Proceso de coloración en LifeGlam Salón">
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/img/hero2.jpg" alt="Cliente mostrando resultado final del peinado">
+          <figure class="l-paso">
+            <img src="img/capturas/comisiones.png" alt="Comisiones por estilista con la fórmula a la vista" loading="lazy" width="1440" height="900">
+            <figcaption><b>Comisiones sin discusiones.</b> Lo que gana cada estilista por servicio y por producto, con la fórmula a la vista y la liquidación lista para imprimir.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="testimonials section" id="testimonios" aria-labelledby="testimonials-title">
-      <div class="container testimonial-wrap">
-        <div class="reveal">
-          <p class="eyebrow">Lo que dicen nuestras clientas</p>
-          <h2 id="testimonials-title">Experiencias inolvidables en cada visita</h2>
-        </div>
-        <div class="testimonial-grid">
-          <article class="testimonial-card reveal">
-            <p>“Me asesoraron increíble y el resultado fue exactamente lo que quería. Súper profesionales.”</p>
-            <h3>— Daniela R.</h3>
-          </article>
-          <article class="testimonial-card reveal">
-            <p>“El ambiente es elegante, la atención impecable y mi cabello quedó espectacular.”</p>
-            <h3>— Valeria M.</h3>
-          </article>
-          <article class="testimonial-card reveal">
-            <p>“Definitivamente mi salón de confianza. Cada cita se siente como una experiencia de spa.”</p>
-            <h3>— Andrea P.</h3>
-          </article>
-        </div>
+    <section class="l-sec l-planes-sec" id="planes">
+      <div class="l-wrap">
+        <h2 class="l-h2">Tres planes, o arme el suyo</h2>
+        <p class="l-sub">Cada plan se puede probar completo ahora mismo. La cotización depende de sus estilistas y sedes, por eso la conversamos por WhatsApp.</p>
+        <div class="l-planes" id="planes-lista"></div>
+        <div class="l-arma caja" id="arma"></div>
       </div>
     </section>
 
-    <section class="cta section" id="contacto" aria-label="Reserva tu cita">
-      <div class="container cta-box reveal">
-        <h2>Agenda tu cita hoy mismo</h2>
-        <p>Escríbenos por WhatsApp y recibe una asesoría personalizada para tu próximo cambio de look.</p>
-        <button class="btn btn-whatsapp whatsapp" type="button">Quiero reservar por WhatsApp</button>
+    <section class="l-sec" id="calculadora">
+      <div class="l-wrap l-dos">
+        <div>
+          <h2>¿Cuánto se le va en sillas vacías?</h2>
+          <p class="l-sub">Calculadora de estimación. Cambie los valores por los de su salón.</p>
+          <div class="l-calc" id="calc"></div>
+        </div>
+        <div class="l-calc-res caja" id="calc-res" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="l-sec l-probar" id="probar">
+      <div class="l-wrap">
+        <h2 class="l-h2">Pruébelo con el rol que le interesa</h2>
+        <div class="l-plan-sel" role="radiogroup" aria-label="Plan para probar" id="plan-sel"></div>
+        <div class="l-roles" id="roles"></div>
+        <p class="l-sub">Enlaces útiles para presentar: <a href="app.html?demo=recepcion&plan=completo#/agenda?nueva=1&ejemplo=1">agendar con el mejor horario</a> · <a href="app.html?demo=recepcion&plan=completo#/recordatorios?t=reactivar">clientas a las que les toca volver</a> · <a href="web.html#reservar">reservar como clienta</a></p>
+      </div>
+    </section>
+
+    <section class="l-sec l-honesto">
+      <div class="l-wrap l-dos">
+        <h2>Qué es real y qué es simulado en este demo</h2>
+        <ul class="l-lista">
+          <li><b>Real:</b> la agenda por estilista sin cruces, el puntaje del mejor horario, la reserva desde la web con horarios libres, el cobro con propina, las comisiones, la caja con arqueo, los reportes y la exportación a Excel.</li>
+          <li><b>Simulado:</b> el envío de boletas a SUNAT, los mensajes de WhatsApp y el cobro con tarjeta.</li>
+          <li><b>Ficticio:</b> el salón LifeGlam, sus estilistas, clientas y teléfonos. Los datos viven solo en su navegador y se regeneran cada día.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="l-sec l-cierre">
+      <div class="l-wrap">
+        <h2>¿Quiere verlo con la agenda de su salón?</h2>
+        <p>Le mostramos el sistema en una llamada de 15 minutos y cargamos sus servicios, precios y estilistas.</p>
+        <a class="btn btn-primary btn-lg" id="wa-cierre" target="_blank" rel="noopener" href="#">Escribir por WhatsApp</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <p>© <span id="year"></span> LifeGlam Salón. Todos los derechos reservados.</p>
-      <a class="whatsapp-link whatsapp" href="javascript:void(0)">WhatsApp: +51 957 111 471</a>
+  <footer class="l-pie">
+    <div class="l-wrap l-pie-in">
+      <span>LifeGlam es un demo de <b>LifeSystem Solutions</b>. Salón y datos ficticios.</span>
+      <a href="web.html">Web de ejemplo</a>
+      <a href="app.html">Entrar al sistema</a>
     </div>
   </footer>
 
-  <button class="whatsapp-float whatsapp" type="button" aria-label="Abrir WhatsApp para reservar">
-    <span>💬</span>
-  </button>
-
-  <script src="js/script.js"></script>
+  <script src="js/icons.js?v=3"></script>
+  <script src="js/motor.js?v=3"></script>
+  <script src="js/planes.js?v=3"></script>
+  <script src="js/seed.js?v=3"></script>
+  <script src="js/store.js?v=3"></script>
+  <script src="js/ui.js?v=3"></script>
+  <script src="js/landing.js?v=3"></script>
 </body>
 </html>

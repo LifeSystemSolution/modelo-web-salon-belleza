@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeGlam Salón · Color, corte, uñas y cejas en Miraflores</title>
+  <meta name="description" content="Web de ejemplo de un salón de belleza ficticio: servicios con precios, reserva en línea con horarios reales y contacto por WhatsApp. Hecha por LifeSystem Solutions.">
+  <meta property="og:title" content="LifeGlam Salón">
+  <meta property="og:description" content="Reserva tu cita en línea con horarios reales.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero2.jpg">
+  <meta property="og:locale" content="es_PE">
+  <meta name="theme-color" content="#2d1638">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/web.css?v=3">
+</head>
+<body>
+  <p class="demo-bar">Web de ejemplo hecha por LifeSystem Solutions · salón y datos ficticios · <a href="index.html#planes">Ver planes del sistema</a></p>
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Inicio LifeGlam Salón">
+        <span class="brand-logo">LG</span>
+        <span class="brand-text">LifeGlam Salón</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#reservar">Reservar</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn-ingresar" href="app.html" title="Acceso para el personal del salón"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><span>Ingresar<span class="hide-s"> al sistema</span></span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" aria-label="Presentación del salón">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <h1>Color, corte y cuidado con alguien que recuerda cómo te gusta.</h1>
+        <p class="hero-copy">Coloración, tratamientos, uñas y cejas en Miraflores. Reserva en línea en el horario que de verdad está libre, sin esperar respuesta.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#reservar">Reservar en línea</a>
+          <button class="btn btn-secondary whatsapp" type="button">Escribir por WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <figure class="about-image reveal">
+          <img src="assets/img/about.jpg" alt="Interior del salón con espejos iluminados">
+        </figure>
+        <div class="about-copy reveal">
+          <h2 id="about-title">Tu estilista guarda tu fórmula</h2>
+          <p>Cada visita queda en tu ficha: el tono de tu tinte, el tiempo de exposición y lo que no le va a tu cuero cabelludo. Así tu color sale igual cada vez, aunque pasen meses.</p>
+          <ul class="datos-list">
+            <li><b>Lunes a sábado</b><span>9:00 a. m. a 8:00 p. m.</span></li>
+            <li><b>4 especialistas</b><span>Color, corte, uñas y cejas</span></li>
+            <li><b>Precio antes de empezar</b><span>Te lo decimos al reservar</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title" class="reveal">Servicios y precios</h2>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <img src="assets/img/service-estilo.jpg" alt="Coloración profesional">
+            <div class="service-body"><h3>Color</h3><p>Tinte de raíz, tinte completo, mechas y balayage con diagnóstico previo.</p></div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/img/service-tratamiento.jpg" alt="Aplicación de tratamiento capilar">
+            <div class="service-body"><h3>Tratamientos</h3><p>Hidratación profunda, keratina y botox capilar para recuperar brillo.</p></div>
+          </article>
+          <article class="service-card reveal">
+            <img src="assets/img/service-peinado.jpg" alt="Peinado para ocasión especial">
+            <div class="service-body"><h3>Corte y peinado</h3><p>Corte, brushing, ondas y peinados de evento.</p></div>
+          </article>
+        </div>
+        <div class="precios reveal" id="precios"></div>
+      </div>
+    </section>
+
+    <section class="reserva section" id="reservar" aria-labelledby="reserva-title">
+      <div class="container">
+        <h2 id="reserva-title">Reserva tu cita</h2>
+        <p class="sub">Elige el servicio y te mostramos solo los horarios que están libres de verdad.</p>
+        <div class="reserva-box" id="reserva"></div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="reveal">Galería</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item large reveal"><img src="assets/img/antes-despues.jpg" alt="Antes y después de una coloración" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="assets/img/hero.jpg" alt="Interior del salón con espejos dorados" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="assets/img/productos.jpg" alt="Productos de cuidado capilar" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="assets/img/service-coloracion.jpg" alt="Proceso de coloración con papel aluminio" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="assets/img/hero2.jpg" alt="Peinado recogido terminado" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="visita section" aria-labelledby="visita-title">
+      <div class="container">
+        <h2 id="visita-title" class="reveal">Cómo es tu visita</h2>
+        <ol class="pasos-visita">
+          <li class="reveal"><b>Reservas</b><span>En línea o por WhatsApp. Un día antes te recordamos la hora.</span></li>
+          <li class="reveal"><b>Te asesoramos</b><span>Antes de empezar revisamos tu cabello y tu ficha, y te confirmamos el precio.</span></li>
+          <li class="reveal"><b>Te avisamos tu retoque</b><span>Cuando toca tu siguiente color o manicure, te escribimos para separar tu hora.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta section" id="contacto" aria-label="Contacto">
+      <div class="container cta-box reveal">
+        <h2>¿Prefieres conversarlo?</h2>
+        <p id="w-dir"></p>
+        <button class="btn btn-whatsapp whatsapp" type="button">Escribir por WhatsApp</button>
+        <p class="nota-demo">En esta web de ejemplo, el WhatsApp va a LifeSystem Solutions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p id="w-razon">LifeGlam Salón</p>
+      <a href="#reservar">Reservar</a>
+      <a href="app.html">Ingresar al sistema</a>
+    </div>
+  </footer>
+
+  <button class="whatsapp-float whatsapp" type="button" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19z"/><path d="M9 9.2c0 2.8 2.6 5.6 5.6 5.8l1.3-1.4-1.8-1-.9.8c-1-.4-2.1-1.5-2.5-2.5l.8-.9-1-1.8z"/></svg>
+  </button>
+
+  <script src="js/icons.js?v=3"></script>
+  <script src="js/motor.js?v=3"></script>
+  <script src="js/planes.js?v=3"></script>
+  <script src="js/seed.js?v=3"></script>
+  <script src="js/store.js?v=3"></script>
+  <script src="js/ui.js?v=3"></script>
+  <script src="js/web.js?v=3"></script>
+</body>
+</html>
